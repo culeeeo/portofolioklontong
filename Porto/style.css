@@ -1,0 +1,213 @@
+/* RESET & VARIABEL WARNA */
+:root {
+    --bg-color: #0a0a0a;         /* Hitam sinematik */
+    --text-color: #a3a3a3;       /* Abu-abu terang untuk teks agar nyaman dibaca */
+    --heading-color: #ffffff;    /* Putih murni untuk judul */
+    --accent-color: #4a4a4a;     /* Aksen abu-abu gelap */
+    --border-color: #222222;     /* Warna garis pembatas */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--heading-color);
+    font-weight: 600;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    border-bottom: 1px solid transparent;
+}
+
+a:hover {
+    color: var(--heading-color);
+    border-bottom: 1px solid var(--heading-color);
+}
+
+/* LAYOUT KONTAMER */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+/* HEADER / DATA DIRI */
+.header-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.name {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin-bottom: 25px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 0.9rem;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 40px 0;
+}
+
+/* BAGIAN (SECTION) UMUM */
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    display: inline-block;
+}
+
+.summary-text {
+    font-size: 1rem;
+    font-weight: 300;
+    text-align: justify;
+}
+
+/* ITEM RESUME (PENGALAMAN & PENDIDIKAN) */
+.resume-item {
+    margin-bottom: 30px;
+}
+
+.resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    font-size: 1.1rem;
+}
+
+.job-date {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+}
+
+.company-name {
+    font-size: 1rem;
+    font-weight: 400;
+    font-style: italic;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.job-details {
+    list-style-type: none;
+    font-weight: 300;
+    font-size: 0.95rem;
+}
+
+.job-details li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+}
+
+.job-details li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--heading-color);
+}
+
+/* KEAHLIAN (SKILLS) */
+.skills-container {
+    display: flex;
+    gap: 40px;
+}
+
+.skill-category {
+    flex: 1;
+}
+
+.skill-category h3 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+}
+
+.skill-list {
+    list-style-type: none;
+    font-weight: 300;
+}
+
+.skill-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+.skill-list li:last-child {
+    border-bottom: none;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 0.8rem;
+    color: var(--accent-color);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .name {
+        font-size: 2rem;
+    }
+    
+    .resume-header {
+        flex-direction: column;
+    }
+    
+    .job-date {
+        margin-top: 5px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
